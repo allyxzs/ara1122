@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Weekly mean self-declared intensity">
+<rect width="880" height="460" fill="#160b26"/>
+<text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#f5efff">ARA 1122 — Weekly mean intensity (self-declared, 0–10)</text>
+<line x1="80" y1="370.0" x2="800" y2="370.0" stroke="#4c2a72" stroke-width="1"/>
+<text x="46" y="375.0" font-family="monospace" font-size="14" fill="#c9b3ec">0</text>
+<line x1="80" y1="230.0" x2="800" y2="230.0" stroke="#4c2a72" stroke-width="1"/>
+<text x="46" y="235.0" font-family="monospace" font-size="14" fill="#c9b3ec">5</text>
+<line x1="80" y1="90.0" x2="800" y2="90.0" stroke="#4c2a72" stroke-width="1"/>
+<text x="46" y="95.0" font-family="monospace" font-size="14" fill="#c9b3ec">10</text>
+<rect x="140.0" y="177.9" width="120.0" height="192.1" rx="12" fill="#8b5cf6"/>
+<text x="200.0" y="165.9" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#fbbf24">6.86</text>
+<text x="200.0" y="400" text-anchor="middle" font-family="monospace" font-size="14" fill="#c9b3ec">2026-11-23</text>
+<text x="200.0" y="422" text-anchor="middle" font-family="monospace" font-size="13" fill="#9d86c4">7 entries</text>
+<rect x="380.0" y="214.0" width="120.0" height="156.0" rx="12" fill="#8b5cf6"/>
+<text x="440.0" y="202.0" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#fbbf24">5.57</text>
+<text x="440.0" y="400" text-anchor="middle" font-family="monospace" font-size="14" fill="#c9b3ec">2026-11-30</text>
+<text x="440.0" y="422" text-anchor="middle" font-family="monospace" font-size="13" fill="#9d86c4">7 entries</text>
+<rect x="620.0" y="258.0" width="120.0" height="112.0" rx="12" fill="#8b5cf6"/>
+<text x="680.0" y="246.0" text-anchor="middle" font-family="monospace" font-size="20" font-weight="700" fill="#fbbf24">4.00</text>
+<text x="680.0" y="400" text-anchor="middle" font-family="monospace" font-size="14" fill="#c9b3ec">2026-12-07</text>
+<text x="680.0" y="422" text-anchor="middle" font-family="monospace" font-size="13" fill="#9d86c4">7 entries</text>
+<polyline points="80.0,146.0 116.0,174.0 152.0,146.0 188.0,202.0 224.0,174.0 260.0,230.0 296.0,174.0 332.0,174.0 368.0,202.0 404.0,230.0 440.0,202.0 476.0,230.0 512.0,258.0 548.0,202.0 584.0,230.0 620.0,258.0 656.0,230.0 692.0,286.0 728.0,258.0 764.0,286.0 800.0,258.0" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="80.0" cy="146.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="116.0" cy="174.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="152.0" cy="146.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="188.0" cy="202.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="224.0" cy="174.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="260.0" cy="230.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="296.0" cy="174.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="332.0" cy="174.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="368.0" cy="202.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="404.0" cy="230.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="440.0" cy="202.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="476.0" cy="230.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="512.0" cy="258.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="548.0" cy="202.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="584.0" cy="230.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="620.0" cy="258.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="656.0" cy="230.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="692.0" cy="286.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="728.0" cy="258.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="764.0" cy="286.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<circle cx="800.0" cy="258.0" r="5" fill="#f59e0b" stroke="#160b26" stroke-width="2"/>
+<text x="40" y="438" font-family="monospace" font-size="14" fill="#9d86c4">Personal journal only — no diagnosis, no clinical reading. Intensity is subjective self-declaration.</text>
+</svg>
