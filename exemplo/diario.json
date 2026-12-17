@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {"date": "2026-12-07", "intensity": 6, "triggers": ["work deadline", "news"], "symptoms": ["tension"], "sleep_hours": 6.5, "strategies": ["walk"], "note": "fictional example"},
+    {"date": "2026-12-08", "intensity": 5, "triggers": ["traffic"], "symptoms": ["restlessness"], "sleep_hours": 7, "strategies": ["breathing pause"], "note": ""},
+    {"date": "2026-12-09", "intensity": 7, "triggers": ["work deadline"], "symptoms": ["racing heart", "tension"], "sleep_hours": 6, "strategies": ["journaling"], "note": ""},
+    {"date": "2026-12-10", "intensity": 4, "triggers": ["family"], "symptoms": ["tension"], "sleep_hours": 7.5, "strategies": ["call a friend", "walk"], "note": ""},
+    {"date": "2026-12-11", "intensity": 5, "triggers": ["news"], "symptoms": ["trouble sleeping"], "sleep_hours": 7, "strategies": ["limit news"], "note": ""},
+    {"date": "2026-12-12", "intensity": 3, "triggers": ["social event"], "symptoms": ["stomach knot"], "sleep_hours": 8, "strategies": ["exercise"], "note": ""},
+    {"date": "2026-12-13", "intensity": 4, "triggers": ["money"], "symptoms": ["irritability"], "sleep_hours": 7.5, "strategies": ["journaling", "walk"], "note": ""}
+  ]
+}
